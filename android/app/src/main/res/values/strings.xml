@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">capacitordemo</string>
+    <string name="title_activity_main">capacitordemo</string>
+    <string name="package_name">capacitor.demo.miguel</string>
+    <string name="custom_url_scheme">capacitor.demo.miguel</string>
+</resources>
