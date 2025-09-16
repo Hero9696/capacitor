@@ -8,5 +8,14 @@ import { IonHeader, IonToolbar, IonTitle, IonContent } from '@ionic/angular/stan
   imports: [IonHeader, IonToolbar, IonTitle, IonContent],
 })
 export class HomePage {
-  constructor() {}
+  constructor() {
+
+      const demo={hola: 'mundo',
+    error: 'el error es este'
+  };
+
+  console.log('el error es este ->', demo);
+  }
+
+
 }
